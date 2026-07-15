@@ -1,0 +1,45 @@
+# PLINK output files (large binaries)
+*.bed
+*.bim.bak
+*.fam.bak
+*.log
+*.nosex
+*.genome
+*.mendel
+*.mendel.fam
+*.mendel.lmendel
+
+# VCF files (large)
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.bcf
+
+# ANNOVAR input/output
+*.avinput
+*.annovar.txt
+
+# Results (too large for git; use DVC or share via Zenodo)
+01-Plink_fam_fix/
+results/*.tdt
+results/*.frq
+results/*.genome
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.env
+venv/
+*.egg-info/
+
+# R
+.Rhistory
+.RData
+*.Rout
+
+# System
+.DS_Store
+Thumbs.db
+*.swp

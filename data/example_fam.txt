@@ -1,0 +1,17 @@
+# PLINK .fam file format — Family pedigree for metopic craniosynostosis trios
+# Columns: FID  IID  Father_IID  Mother_IID  Sex  Phenotype
+# Sex:       1=Male, 2=Female, 0=Unknown
+# Phenotype: 1=Control (unaffected parent), 2=Case (affected child), -9=Missing
+#
+# Example trio structure:
+#   Trio 1: Affected child (case) + unaffected father + unaffected mother
+#
+FAM001  5136-SB-1280  5136-SB-0214  5136-SB-0215  2  2
+FAM001  5136-SB-0214  0             0              1  1
+FAM001  5136-SB-0215  0             0              2  1
+FAM002  5136-SB-0663  5136-SB-0664  5136-SB-0665  1  2
+FAM002  5136-SB-0664  0             0              1  1
+FAM002  5136-SB-0665  0             0              2  1
+FAM003  5136-SB-0666  5136-SB-0667  5136-SB-0668  2  2
+FAM003  5136-SB-0667  0             0              1  1
+FAM003  5136-SB-0668  0             0              2  1
